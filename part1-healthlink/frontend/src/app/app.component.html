@@ -1,0 +1,390 @@
+<div class="app-shell">
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a class="brand" href="javascript:void(0)">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path
+                d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"
+              />
+              <path d="M7.5 11.5h2l1.5-2.5 2 5 1.5-2.5h2" />
+            </svg>
+          </span>
+          <span class="brand-text">HealthLink</span>
+        </a>
+
+        <nav class="nav-tabs" aria-label="Primary navigation">
+          <a class="nav-tab active" href="javascript:void(0)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 9.5 12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1V9.5Z" />
+            </svg>
+            <span>Home</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="user-badge">
+        <div class="user-avatar">JO</div>
+        <div class="user-meta">
+          <span class="user-name">John</span>
+          <span class="user-role">Patient</span>
+        </div>
+        <svg class="user-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m6 9 6 6 6-6" />
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <div class="workspace" [class.drawer-open]="isDrawerOpen">
+    <main class="main-area">
+      <!-- Hero Banner -->
+      <section class="hero-banner">
+        <div class="hero-icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3" />
+            <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4" />
+            <circle cx="20" cy="10" r="2" />
+          </svg>
+        </div>
+        <div class="hero-copy">
+          <p class="hero-eyebrow">Welcome to HealthLink</p>
+          <h1 class="hero-title">Consult a Doctor</h1>
+          <p class="hero-subtitle">Chat or video call with a licensed doctor, 9am–10pm daily.</p>
+        </div>
+      </section>
+
+      @if (loadError) {
+        <div class="alert alert-error" role="alert">
+          <span>{{ loadError }}</span>
+          <button type="button" class="retry-btn" (click)="loadInitialData()">Retry</button>
+        </div>
+      }
+
+      @if (isLoading) {
+        <div class="loading-state">Loading doctors and consultations...</div>
+      } @else {
+        <!-- Two-Column Content Grid -->
+        <div class="content-grid">
+          <!-- Left Card: Available Doctors -->
+          <section class="panel-card">
+            <header class="panel-header">
+              <div class="panel-title-row">
+                <svg class="panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+                <h2>Available Doctors</h2>
+              </div>
+              <p class="panel-subtitle">
+                Find the right doctor for your needs. All doctors are available for online consultations.
+              </p>
+            </header>
+
+            <div class="doctor-list">
+              @for (doctor of doctors; track doctor.id) {
+                <article
+                  class="doctor-card"
+                  [class.selected]="isDrawerOpen && selectedDoctor?.id === doctor.id"
+                >
+                  <div class="doctor-info">
+                    <img
+                      class="doctor-avatar"
+                      [src]="doctor.avatarUrl"
+                      [alt]="doctor.name"
+                    />
+                    <div class="doctor-details">
+                      <h3 class="doctor-name">{{ doctor.name }}</h3>
+                      <p class="doctor-specialty">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3" />
+                          <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4" />
+                          <circle cx="20" cy="10" r="2" />
+                        </svg>
+                        <span>{{ doctor.specialty }}</span>
+                      </p>
+                      <p class="doctor-availability">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>{{ doctor.availability }}</span>
+                      </p>
+                    </div>
+                  </div>
+
+                  <button
+                    type="button"
+                    class="book-btn"
+                    (click)="openBookingDrawer(doctor)"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="3" y="4" width="18" height="18" rx="2" />
+                      <path d="M16 2v4M8 2v4M3 10h18" />
+                    </svg>
+                    <span>Book Consultation</span>
+                  </button>
+                </article>
+              }
+            </div>
+          </section>
+
+          <!-- Middle Card: My Consultations -->
+          <section class="panel-card">
+            <header class="panel-header">
+              <div class="panel-title-row">
+                <svg class="panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="18" rx="2" />
+                  <path d="M16 2v4M8 2v4M3 10h18" />
+                </svg>
+                <h2>My Consultations</h2>
+              </div>
+              <p class="panel-subtitle">View your upcoming and past consultations.</p>
+            </header>
+
+            <div class="consultation-list">
+              @for (item of consultations; track item.id) {
+                <article class="consultation-card">
+                  <div
+                    class="consultation-type-badge"
+                    [class.completed]="item.status === 'Completed'"
+                    aria-hidden="true"
+                  >
+                    @if (item.type === 'Video Call') {
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" />
+                        <rect x="2" y="6" width="14" height="12" rx="2" />
+                      </svg>
+                    } @else {
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                      </svg>
+                    }
+                  </div>
+
+                  <div class="consultation-body">
+                    <div class="consultation-top">
+                      <h3 class="consultation-doctor">{{ item.doctorName }}</h3>
+                      <span
+                        class="status-pill"
+                        [class.scheduled]="item.status === 'Scheduled'"
+                        [class.completed]="item.status === 'Completed'"
+                      >
+                        {{ item.status }}
+                      </span>
+                    </div>
+                    <p class="consultation-meta">
+                      {{ item.doctorSpecialty }} &middot; {{ item.type }}
+                    </p>
+                    <p class="consultation-time">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2" />
+                        <path d="M16 2v4M8 2v4M3 10h18" />
+                      </svg>
+                      <span>{{ item.preferredTime }}</span>
+                    </p>
+                  </div>
+
+                  <svg class="row-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="m9 18 6-6-6-6" />
+                  </svg>
+                </article>
+              } @empty {
+                <p class="empty-text">No consultations booked yet.</p>
+              }
+            </div>
+          </section>
+        </div>
+      }
+    </main>
+
+    <!-- Right Slide-Over / Side Panel: Book Consultation -->
+    @if (isDrawerOpen && selectedDoctor) {
+      <aside class="booking-drawer" aria-label="Book Consultation">
+        <div class="drawer-header">
+          <div>
+            <h2 class="drawer-title">Book Consultation</h2>
+            <p class="drawer-subtitle">
+              Schedule a consultation with {{ selectedDoctor.name }}
+            </p>
+          </div>
+          <button
+            type="button"
+            class="close-btn"
+            aria-label="Close booking panel"
+            (click)="closeBookingDrawer()"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="selected-doctor-summary">
+          <img
+            class="summary-avatar"
+            [src]="selectedDoctor.avatarUrl"
+            [alt]="selectedDoctor.name"
+          />
+          <div>
+            <h3 class="summary-name">{{ selectedDoctor.name }}</h3>
+            <p class="summary-specialty">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3" />
+                <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4" />
+                <circle cx="20" cy="10" r="2" />
+              </svg>
+              <span>{{ selectedDoctor.specialty }}</span>
+            </p>
+            <p class="summary-availability">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>{{ selectedDoctor.availability }}</span>
+            </p>
+          </div>
+        </div>
+
+        <form class="booking-form" (ngSubmit)="submitBooking()">
+          <!-- Step 1: Consultation Type -->
+          <div class="form-step">
+            <div class="step-label">
+              <span class="step-badge">1</span>
+              <span>Consultation Type</span>
+            </div>
+
+            <div class="type-grid">
+              <button
+                type="button"
+                class="type-card"
+                [class.active]="consultationType === 'Chat'"
+                (click)="selectConsultationType('Chat')"
+              >
+                <div class="type-card-top">
+                  <span class="type-icon-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                    </svg>
+                  </span>
+                  <span class="radio-indicator" [class.checked]="consultationType === 'Chat'">
+                    @if (consultationType === 'Chat') {
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                        <path d="M20 6 9 17l-5-5" />
+                      </svg>
+                    }
+                  </span>
+                </div>
+                <strong class="type-name">Chat</strong>
+                <span class="type-desc">Text-based consultation (usually faster)</span>
+              </button>
+
+              <button
+                type="button"
+                class="type-card"
+                [class.active]="consultationType === 'Video Call'"
+                (click)="selectConsultationType('Video Call')"
+              >
+                <div class="type-card-top">
+                  <span class="type-icon-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" />
+                      <rect x="2" y="6" width="14" height="12" rx="2" />
+                    </svg>
+                  </span>
+                  <span
+                    class="radio-indicator"
+                    [class.checked]="consultationType === 'Video Call'"
+                  >
+                    @if (consultationType === 'Video Call') {
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                        <path d="M20 6 9 17l-5-5" />
+                      </svg>
+                    }
+                  </span>
+                </div>
+                <strong class="type-name">Video Call</strong>
+                <span class="type-desc">Face-to-face consultation (via video)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 2: Preferred Time -->
+          <div class="form-step">
+            <label class="step-label" for="preferredTimeSelect">
+              <span class="step-badge">2</span>
+              <span>Preferred Time</span>
+            </label>
+
+            <div class="select-wrap">
+              <svg class="select-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+              </svg>
+              <select
+                id="preferredTimeSelect"
+                name="preferredTime"
+                [(ngModel)]="preferredTime"
+                required
+              >
+                @for (slot of selectedDoctor.availableSlots; track slot) {
+                  <option [value]="slot">{{ slot }}</option>
+                }
+              </select>
+            </div>
+
+            <p class="helper-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 16v-4M12 8h.01" />
+              </svg>
+              <span>Please select a time within the doctor's available hours.</span>
+            </p>
+          </div>
+
+          <!-- Step 3: Reason for Visit -->
+          <div class="form-step">
+            <label class="step-label" for="reasonTextarea">
+              <span class="step-badge">3</span>
+              <span>Reason for Visit</span>
+            </label>
+
+            <textarea
+              id="reasonTextarea"
+              name="reason"
+              rows="4"
+              maxlength="500"
+              placeholder="Fever and sore throat for 2 days..."
+              [(ngModel)]="reason"
+              required
+            ></textarea>
+            <div class="char-counter">{{ reason.length }}/500</div>
+          </div>
+
+          @if (submitError) {
+            <div class="form-feedback error" role="alert">{{ submitError }}</div>
+          }
+
+          @if (successMessage) {
+            <div class="form-feedback success" role="status">{{ successMessage }}</div>
+          }
+
+          <button type="submit" class="confirm-btn" [disabled]="isSubmitting">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <path d="M16 2v4M8 2v4M3 10h18" />
+            </svg>
+            <span>{{ isSubmitting ? 'Booking...' : 'Confirm Booking' }}</span>
+          </button>
+
+          <p class="security-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+            <span>Your information is secure and confidential.</span>
+          </p>
+        </form>
+      </aside>
+    }
+  </div>
+</div>

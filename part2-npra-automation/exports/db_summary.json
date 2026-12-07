@@ -1,0 +1,427 @@
+{
+  "generated_at": "2026-12-07T14:43:50.894522+00:00",
+  "total_documents_processed": 23,
+  "total_products_stored": 12165,
+  "breakdown_by_dca": [
+    {
+      "dca_number": "DCA404",
+      "document_title": "DCA404",
+      "record_count": 494,
+      "processed_at": "2026-12-07T14:16:21.455426+00:00"
+    },
+    {
+      "dca_number": "DCA405",
+      "document_title": "DCA405",
+      "record_count": 450,
+      "processed_at": "2026-12-07T14:16:26.215614+00:00"
+    },
+    {
+      "dca_number": "DCA406",
+      "document_title": "DCA406",
+      "record_count": 485,
+      "processed_at": "2026-12-07T14:16:31.743805+00:00"
+    },
+    {
+      "dca_number": "DCA407",
+      "document_title": "DCA407",
+      "record_count": 412,
+      "processed_at": "2026-12-07T14:16:36.259290+00:00"
+    },
+    {
+      "dca_number": "DCA408",
+      "document_title": "DCA408",
+      "record_count": 671,
+      "processed_at": "2026-12-07T14:16:43.083414+00:00"
+    },
+    {
+      "dca_number": "DCA409",
+      "document_title": "DCA409",
+      "record_count": 407,
+      "processed_at": "2026-12-07T14:16:47.359258+00:00"
+    },
+    {
+      "dca_number": "DCA410",
+      "document_title": "DCA410",
+      "record_count": 535,
+      "processed_at": "2026-12-07T14:16:52.345115+00:00"
+    },
+    {
+      "dca_number": "DCA411",
+      "document_title": "DCA411",
+      "record_count": 780,
+      "processed_at": "2026-12-07T14:17:01.275892+00:00"
+    },
+    {
+      "dca_number": "DCA412",
+      "document_title": "DCA412",
+      "record_count": 604,
+      "processed_at": "2026-12-07T14:17:07.215914+00:00"
+    },
+    {
+      "dca_number": "DCA413",
+      "document_title": "DCA413",
+      "record_count": 442,
+      "processed_at": "2026-12-07T14:17:11.703248+00:00"
+    },
+    {
+      "dca_number": "DCA414",
+      "document_title": "DCA414",
+      "record_count": 528,
+      "processed_at": "2026-12-07T14:17:17.087631+00:00"
+    },
+    {
+      "dca_number": "DCA415",
+      "document_title": "DCA415",
+      "record_count": 502,
+      "processed_at": "2026-12-07T14:17:22.116101+00:00"
+    },
+    {
+      "dca_number": "DCA416",
+      "document_title": "DCA416",
+      "record_count": 564,
+      "processed_at": "2026-12-07T14:17:27.839031+00:00"
+    },
+    {
+      "dca_number": "DCA417",
+      "document_title": "DCA417",
+      "record_count": 575,
+      "processed_at": "2026-12-07T14:17:33.680274+00:00"
+    },
+    {
+      "dca_number": "DCA418",
+      "document_title": "DCA418",
+      "record_count": 403,
+      "processed_at": "2026-12-07T14:17:38.032138+00:00"
+    },
+    {
+      "dca_number": "DCA419",
+      "document_title": "DCA419",
+      "record_count": 438,
+      "processed_at": "2026-12-07T14:17:42.532968+00:00"
+    },
+    {
+      "dca_number": "DCA420",
+      "document_title": "DCA420",
+      "record_count": 555,
+      "processed_at": "2026-12-07T14:17:50.972302+00:00"
+    },
+    {
+      "dca_number": "DCA421",
+      "document_title": "DCA421",
+      "record_count": 424,
+      "processed_at": "2026-12-07T14:17:58.548411+00:00"
+    },
+    {
+      "dca_number": "DCA422",
+      "document_title": "DCA422",
+      "record_count": 703,
+      "processed_at": "2026-12-07T14:18:06.599970+00:00"
+    },
+    {
+      "dca_number": "DCA423",
+      "document_title": "DCA423",
+      "record_count": 622,
+      "processed_at": "2026-12-07T14:18:13.953139+00:00"
+    },
+    {
+      "dca_number": "DCA424",
+      "document_title": "DCA424",
+      "record_count": 441,
+      "processed_at": "2026-12-07T14:18:18.463295+00:00"
+    },
+    {
+      "dca_number": "DCA425",
+      "document_title": "DCA425",
+      "record_count": 603,
+      "processed_at": "2026-12-07T14:18:25.597171+00:00"
+    },
+    {
+      "dca_number": "DCA426",
+      "document_title": "DCA426",
+      "record_count": 527,
+      "processed_at": "2026-12-07T14:36:23.112906+00:00"
+    }
+  ],
+  "sample_records": [
+    {
+      "id": 1,
+      "registration_no": "MAL10011922TC",
+      "product_name": "Cordyceps Capsule 350mg",
+      "holder": "LO HONG KA (INTERNATIONAL) SDN BHD",
+      "manufacturer": "ORIENT LABORATORIES SDN. BHD.(MALAYSIA)",
+      "status": "COH APPROVE",
+      "category": "NATURAL PRODUCT- TRADITIONAL(GENERAL)",
+      "register_date": "31-01-2025",
+      "expiry_date": "31-01-2030",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 2,
+      "registration_no": "MAL14035052XCZ",
+      "product_name": "Betadine Antiseptic Cream 5% w/w",
+      "holder": "iNova Pharmaceuticals (Singapore) Pte Ltd (incorporated In Singapore) Malaysia Branch",
+      "manufacturer": "Mundipharma Pharmaceuticals Ltd(CYPRUS)",
+      "status": "COH APPROVE",
+      "category": "NON PRESCRIPTION- ABRIDGE",
+      "register_date": "29-03-2024",
+      "expiry_date": "29-03-2029",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 3,
+      "registration_no": "MAL14055180XCZ",
+      "product_name": "Betadine Dry Powder Spray 2.5% w/w",
+      "holder": "iNova Pharmaceuticals (Singapore) Pte Ltd (incorporated In Singapore) Malaysia Branch",
+      "manufacturer": "Mundipharma Pharmaceuticals Ltd(CYPRUS)",
+      "status": "COH APPROVE",
+      "category": "NON PRESCRIPTION- ABRIDGE",
+      "register_date": "11-05-2024",
+      "expiry_date": "11-05-2029",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 4,
+      "registration_no": "MAL15065026XCZ",
+      "product_name": "Betadine Sore Throat Spray 0.45%w/v",
+      "holder": "iNova Pharmaceuticals (Singapore) Pte Ltd (incorporated In Singapore) Malaysia Branch",
+      "manufacturer": "Mundipharma Pharmaceuticals Ltd(CYPRUS)",
+      "status": "COH APPROVE",
+      "category": "NON PRESCRIPTION- ABRIDGE",
+      "register_date": "30-06-2020",
+      "expiry_date": "30-06-2025",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 5,
+      "registration_no": "MAL17085001XCZ",
+      "product_name": "Betadine PVP-I Antiseptic Liquid 10%w/v",
+      "holder": "iNova Pharmaceuticals (Singapore) Pte Ltd (incorporated In Singapore) Malaysia Branch",
+      "manufacturer": "Mundipharma Pharmaceuticals Ltd(CYPRUS)",
+      "status": "COH APPROVE",
+      "category": "NON PRESCRIPTION- ABRIDGE",
+      "register_date": "04-08-2022",
+      "expiry_date": "04-08-2027",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 6,
+      "registration_no": "MAL19910206XCZ",
+      "product_name": "BETADINE GARGLE AND MOUTH WASH",
+      "holder": "iNova Pharmaceuticals (Singapore) Pte Ltd (incorporated In Singapore) Malaysia Branch",
+      "manufacturer": "INTERPHIL LABORATORIES INC.(PHILIPPINES)",
+      "status": "COH APPROVE",
+      "category": "NON PRESCRIPTION- ABRIDGE",
+      "register_date": "04-09-2020",
+      "expiry_date": "04-09-2025",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 7,
+      "registration_no": "MAL19910202XCZ",
+      "product_name": "BETADINE ANTISEPTIC OINTMENT",
+      "holder": "iNova Pharmaceuticals (Singapore) Pte Ltd (incorporated In Singapore) Malaysia Branch",
+      "manufacturer": "Mundipharma Pharmaceuticals Ltd(CYPRUS)",
+      "status": "COH APPROVE",
+      "category": "NON PRESCRIPTION- ABRIDGE",
+      "register_date": "04-09-2020",
+      "expiry_date": "04-09-2025",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 8,
+      "registration_no": "MAL14085054XCZ",
+      "product_name": "Betadine Vaginal Gel 10%w/w with applicator",
+      "holder": "iNova Pharmaceuticals (Singapore) Pte Ltd (incorporated In Singapore) Malaysia Branch",
+      "manufacturer": "Mundipharma Pharmaceuticals Ltd.(CYPRUS)",
+      "status": "COH APPROVE",
+      "category": "NON PRESCRIPTION-FULL",
+      "register_date": "30-08-2024",
+      "expiry_date": "30-08-2029",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 9,
+      "registration_no": "MAL19910204XCZ",
+      "product_name": "BETADINE FEMININE WASH WITH DOUCHING APPARATUS",
+      "holder": "iNova Pharmaceuticals (Singapore) Pte Ltd (incorporated In Singapore) Malaysia Branch",
+      "manufacturer": "INTERPHIL LABORATORIES INC.(PHILIPPINES)",
+      "status": "COH APPROVE",
+      "category": "NON PRESCRIPTION-FULL",
+      "register_date": "04-09-2020",
+      "expiry_date": "04-09-2025",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 10,
+      "registration_no": "MAL23106066N",
+      "product_name": "AllerFit\u2122 Capsule",
+      "holder": "SYNCOLIFE SDN. BHD.",
+      "manufacturer": "YANLING NATURAL HYGIENE SDN. BHD.(MALAYSIA)",
+      "status": "COH APPROVE",
+      "category": "HEALTH SUPPLEMENT- GENERAL",
+      "register_date": "19-10-2023",
+      "expiry_date": "19-10-2028",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 11,
+      "registration_no": "MAL20036042TC",
+      "product_name": "Gritz EASE NASAL STICK",
+      "holder": "GRITZ SDN. BHD.",
+      "manufacturer": "SARI TANI DESA SDN. BHD.(MALAYSIA)",
+      "status": "COH APPROVE",
+      "category": "NATURAL PRODUCT- TRADITIONAL(GENERAL)",
+      "register_date": "11-03-2020",
+      "expiry_date": "11-03-2025",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 12,
+      "registration_no": "MAL23126104T",
+      "product_name": "OlioNutri Sacha Inchi Oil 500mg Softgel",
+      "holder": "NAZEN MEDICARE SDN. BHD.",
+      "manufacturer": "RIZQ TEJA RESOURCES (M) SDN. BHD.(MALAYSIA)",
+      "status": "COH APPROVE",
+      "category": "NATURAL PRODUCT- TRADITIONAL(GENERAL)",
+      "register_date": "19-12-2023",
+      "expiry_date": "19-12-2028",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 13,
+      "registration_no": "MAL23126103T",
+      "product_name": "OlioNutri Black Seed Oil 500mg Softgel",
+      "holder": "NAZEN MEDICARE SDN. BHD.",
+      "manufacturer": "RIZQ TEJA RESOURCES (M) SDN. BHD.(MALAYSIA)",
+      "status": "COH APPROVE",
+      "category": "NATURAL PRODUCT- TRADITIONAL(GENERAL)",
+      "register_date": "19-12-2023",
+      "expiry_date": "19-12-2028",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 14,
+      "registration_no": "MAL23126102T",
+      "product_name": "OlioNutri Virgin Olive Oil 500mg Softgel",
+      "holder": "NAZEN MEDICARE SDN. BHD.",
+      "manufacturer": "RIZQ TEJA RESOURCES (M) SDN. BHD.(MALAYSIA)",
+      "status": "COH APPROVE",
+      "category": "NATURAL PRODUCT- TRADITIONAL(GENERAL)",
+      "register_date": "19-12-2023",
+      "expiry_date": "19-12-2028",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 15,
+      "registration_no": "MAL23126101T",
+      "product_name": "OlioNutri Pumpkin Seed Oil 500mg Softgel",
+      "holder": "NAZEN MEDICARE SDN. BHD.",
+      "manufacturer": "RIZQ TEJA RESOURCES (M) SDN. BHD.(MALAYSIA)",
+      "status": "COH APPROVE",
+      "category": "NATURAL PRODUCT- TRADITIONAL(GENERAL)",
+      "register_date": "19-12-2023",
+      "expiry_date": "19-12-2028",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 16,
+      "registration_no": "MAL24066143T",
+      "product_name": "OlioNutri Virgin Coconut Oil 500mg Softgel",
+      "holder": "NAZEN MEDICARE SDN. BHD.",
+      "manufacturer": "RIZQ TEJA RESOURCES (M) SDN. BHD.(MALAYSIA)",
+      "status": "COH APPROVE",
+      "category": "NATURAL PRODUCT- TRADITIONAL(GENERAL)",
+      "register_date": "10-06-2024",
+      "expiry_date": "10-06-2029",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 17,
+      "registration_no": "MAL23126021AZ",
+      "product_name": "Hemapix Film Coated Tablet 5mg",
+      "holder": "SANDOZ PRODUCTS MALAYSIA SDN. BHD.",
+      "manufacturer": "Sandoz Private Limited(INDIA)",
+      "status": "COH APPROVE",
+      "category": "PRESCRIPTION-FULL",
+      "register_date": "07-12-2023",
+      "expiry_date": "07-12-2028",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 18,
+      "registration_no": "MAL23126022AZ",
+      "product_name": "Hemapix Film Coated Tablet 2.5mg",
+      "holder": "SANDOZ PRODUCTS MALAYSIA SDN. BHD.",
+      "manufacturer": "Sandoz Private Limited(INDIA)",
+      "status": "COH APPROVE",
+      "category": "PRESCRIPTION-FULL",
+      "register_date": "07-12-2023",
+      "expiry_date": "07-12-2028",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 19,
+      "registration_no": "MAL09122790T",
+      "product_name": "Yi Qi Cong Ming Tang Extract Powder \"Sheng Chang\"",
+      "holder": "LIFECARE ESSENTIAL SDN. BHD.",
+      "manufacturer": "SHENG CHANG PHARMACEUTICAL CO., LTD.(TAIWAN)",
+      "status": "COS - Approved",
+      "category": "NATURAL PRODUCT- TRADITIONAL(GENERAL)",
+      "register_date": "16-01-2025",
+      "expiry_date": "16-01-2030",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    },
+    {
+      "id": 20,
+      "registration_no": "MAL09082834T",
+      "product_name": "Hua Gai San Extract Powder \"ShengChang\"",
+      "holder": "LIFECARE ESSENTIAL SDN. BHD.",
+      "manufacturer": "SHENG CHANG PHARMACEUTICAL CO., LTD.(TAIWAN)",
+      "status": "COS - Approved",
+      "category": "NATURAL PRODUCT- TRADITIONAL(GENERAL)",
+      "register_date": "16-01-2025",
+      "expiry_date": "16-01-2030",
+      "source_pdf": "Senarai-produk-yang-diluluskan-dalam-PBKD404-16-Jan-2025-website.pdf",
+      "dca_number": "DCA404",
+      "created_at": "2026-12-07T14:16:16.980284+00:00"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Node / Angular
+node_modules/
+dist/
+.angular/
+part1-healthlink/backend/data.json*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Downloaded raw PDFs (re-generated on run; exports/ and npra_products.db are included)
+part2-npra-automation/downloads/*.pdf
+
+# OS / Editor
+.DS_Store
+Thumbs.db
